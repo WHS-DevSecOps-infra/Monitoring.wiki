@@ -1,5 +1,3 @@
-## 7. Monitoring & Logging
-
 ### 1) 정의 및 사용 목적
 
 Monitoring & Logging은 조직의 AWS 환경에서 발생하는 보안 이벤트와 운영 상태를 실시간으로 감지하고 시각화하기 위한 인프라 구성입니다.
@@ -57,7 +55,7 @@ Monitoring & Logging은 조직의 AWS 환경에서 발생하는 보안 이벤트
     a. 최초 1회 실행시키기 위해, lambda의 테스트 기능을 사용하면 되며, json에는 {}로 아무 값도 넣지 않고 테스트 버튼을 누르면 됩니다.(사진 참고)
     b. 테스트가 완료되면, opensearch의 모든 설정 자동화 작업이 완료됩니다.
 
-<img width="820" height="832" alt="image" src="https://github.com/user-attachments/assets/4a6e9d01-bb51-4df8-bfac-312cd8314c7f" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/4a6e9d01-bb51-4df8-bfac-312cd8314c7f" />
 
 
 3. Opensearch의 모든 구성은 자동화되어 있으니, 원하는 형태의 그래프를 선택하여 대시보드를 설정하면 됩니다.

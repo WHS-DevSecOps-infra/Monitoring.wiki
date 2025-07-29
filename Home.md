@@ -10,7 +10,6 @@
 - 협업 기반 제공: 개발팀·운영팀·보안팀 간 원활한 협업이 가능한 프로세스 제공
 
 
-
 ## 2. DevSecOps가 무엇인가?
 
 ### 1) DevSecOps의 개념
@@ -34,12 +33,10 @@
 - Shift-Left 비용 절감: 초기 단계에서 보안 취약점 제거 → 사후 대응 비용 대비 훨씬 경제적임
 
 
-
 ## 3. 아키텍처 개요
 
 - **전체 아키텍처 설계도**
 <img width="100%" height="100%" alt="cloudfence-architecture" src="https://github.com/user-attachments/assets/d7e40853-9556-42ed-adfe-c7f0a0bc9537" />
-
 
 - **아키텍처 동작 흐름**
     - **CI/CD 파이프라인**
@@ -109,7 +106,6 @@
         - WAF + ALB: 트래픽 보안 및 로드밸런싱
         - ECS: 컨테이너 기반 애플리케이션 실행
         - Task Definitions: 애플리케이션 구성 정의
-
 
 
 ## 4. IaC
@@ -187,7 +183,6 @@ terraform {
   }
 }
 ```
-
 
 
 ## 5. CI/CD
